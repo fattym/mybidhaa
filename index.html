@@ -1,0 +1,617 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MyBidhaa | Simplifying Educational Procurement</title>
+    <link rel="stylesheet" href="./css/main.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+      <div class="preloader-content">
+        <img src="img/rv.png" alt="MyBidhaa Logo" style="height: 80px; width: auto; object-fit: contain; margin-bottom: 1rem;">
+        <div class="preloader-track">
+          <div class="preloader-progress" id="preloaderProgress"></div>
+        </div>
+        <div class="preloader-text" id="preloaderText">0%</div>
+      </div>
+    </div>
+
+    <!-- Background Effects -->
+    <div class="interactive-brand-bg">
+      <div class="bg-mesh"></div>
+      <div class="vector-grid"></div>
+      <div class="glow-cluster glow-1"></div>
+      <div class="glow-cluster glow-2"></div>
+      <div class="glow-cluster glow-3"></div>
+    </div>
+
+    <!-- Left Sidebar -->
+    <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+    <aside class="left-sidebar" id="leftSidebar">
+      <div class="sidebar-header">
+        <div class="logo-area brand-area">
+          <img src="img/rv.png" alt="MyBidhaa Logo" style="height: 56px; width: auto; object-fit: contain;">
+        </div>
+        <button class="sidebar-close" id="sidebarClose" aria-label="Close Sidebar">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      
+      <div class="sidebar-content">
+        <div class="sidebar-section">
+          <h3 class="sidebar-title">Main Menu</h3>
+          <nav class="sidebar-nav">
+            <a href="#home" class="sidebar-link">Home</a>
+            <a href="#shop" class="sidebar-link">Shop</a>
+            <a href="#tutors-marketplace" class="sidebar-link">Tutors Marketplace</a>
+            <a href="#edtech" class="sidebar-link">EdTech (Software)</a>
+            <a href="#edtours" class="sidebar-link">EdTours</a>
+            <a href="#about" class="sidebar-link">About Us</a>
+            <a href="#contact-us" class="sidebar-link">Contact Us</a>
+          </nav>
+        </div>
+
+        <div class="sidebar-section">
+          <h3 class="sidebar-title">Quick Links</h3>
+          <div class="sidebar-quicklinks">
+            <a href="#shop" class="sidebar-chip">Academic Resources</a>
+            <a href="#shop" class="sidebar-chip">Uniforms</a>
+            <a href="#shop" class="sidebar-chip">School Furniture</a>
+            <a href="#tutors-marketplace" class="sidebar-chip">Book a Tutor</a>
+            <a href="#edtech" class="sidebar-chip">Request Demo</a>
+            <a href="#edtours" class="sidebar-chip">Tour Brochure</a>
+            <a href="#contact-us" class="sidebar-chip">Bulk Quotes</a>
+            <a href="#contact-us" class="sidebar-chip">Support</a>
+          </div>
+        </div>
+        
+        <div class="sidebar-footer">
+          <a href="#shop" class="btn btn-primary" style="width:100%; display:block; text-align:center;">Shop Now</a>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Global Header -->
+    <header class="main-header">
+      <!-- <div class="header-topbar">
+        <div class="container topbar-inner">
+          <div class="shipping-alert">
+            Free Shipping for orders above KES 10,000
+          </div>
+          <div class="topbar-links">
+            <a href="https://wa.me/254797100500" target="_blank" rel="noreferrer"
+              >WhatsApp Chat</a
+            >
+            <a href="tel:+254797100500">0797100500</a>
+            <a href="mailto:hello@mybidhaa.com">hello@mybidhaa.com</a>
+            <div class="locale-picker">
+              <span>KES</span>
+              <span>EN</span>
+            </div>
+          </div>
+        </div>
+      </div> -->
+
+      <div class="container header-flex">
+        <div class="header-main-row">
+          <div class="brand-area-wrapper" style="display:flex; align-items:center; gap: 1rem;">
+            <button class="desktop-sidebar-toggle" id="sidebarToggle" aria-label="Toggle Navigation">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="3" y1="12" x2="21" y2="12"></line>
+                <line x1="3" y1="6" x2="21" y2="6"></line>
+                <line x1="3" y1="18" x2="21" y2="18"></line>
+              </svg>
+            </button>
+            <a class="logo-area brand-area" href="#home" style="margin-bottom:0;">
+            <img src="img/rv.png" alt="MyBidhaa Logo" style="height: 56px; width: auto; object-fit: contain;">
+            <span class="brand-copy">
+              <span class="brand-tagline">Simplifying Educational Procurement</span>
+            </span>
+          </a>
+
+        </div>
+
+        <div class="header-nav-links">
+          <a href="#">kuzza</a>
+          <a href="#">edtours</a>
+          <a href="#">edsystems</a>
+          <a href="#">edujenga</a>
+        </div>
+
+        <button class="hamburger" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+      <div class="mobile-menu">
+        <a href="#home" class="mobile-nav-item">Home</a>
+        <a href="#shop" class="mobile-nav-item">Shop</a>
+        <a href="#shop" class="mobile-nav-item">Academic Resources</a>
+        <a href="#shop" class="mobile-nav-item">Uniforms</a>
+        <a href="#shop" class="mobile-nav-item">School Furniture</a>
+        <a href="#tutors-marketplace" class="mobile-nav-item">Tutors Marketplace</a>
+        <a href="#edtech" class="mobile-nav-item">EdTech (Software)</a>
+        <a href="#edtours" class="mobile-nav-item">EdTours</a>
+        <a href="#about" class="mobile-nav-item">About Us</a>
+        <a href="#contact-us" class="mobile-nav-item">Contact Us</a>
+        <a href="#contact-us" class="mobile-nav-item">Bulk Quotes</a>
+        <a href="#contact-us" class="mobile-nav-item">Support</a>
+        <a href="#contact-us" class="mobile-nav-item">Schools</a>
+        <a href="#contact-us" class="mobile-nav-item">Parents</a>
+        <a href="#contact-us" class="mobile-nav-item">Tutors</a>
+        <a href="#contact-us" class="mobile-nav-item">Vendors</a>
+        <a href="#contact-us" class="mobile-nav-item">Institutions</a>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+      <div class="bg-orb orb-primary"></div>
+      <div class="bg-orb orb-secondary"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="tagline">Simplifying Educational Procurement</span>
+          <h1>Your One-Stop Solution for All Educational Procurement Needs</h1>
+          <p>
+            Shop, book, manage, and scale everything schools need from one
+            connected marketplace built for parents, tutors, schools, vendors,
+            and institutions.
+          </p>
+          <div class="hero-values">
+            <span>Flexible</span>
+            <span>Convenient</span>
+            <span>Fast</span>
+          </div>
+          <div class="hero-buttons">
+            <a href="#shop" class="btn btn-primary">Shop Now</a>
+            <a href="#contact-us" class="btn btn-outline">Book a Consultation</a>
+          </div>
+        </div>
+        <!-- <div class="hero-panel">
+          <div class="hero-panel-card">
+            <div class="hero-panel-kicker">Marketplace Highlights</div>
+            <div class="hero-panel-grid">
+              <div class="mini-card">Academic & Learning Resources</div>
+              <div class="mini-card">School Operations & Infrastructure</div>
+              <div class="mini-card">Uniforms & Sports</div>
+              <div class="mini-card">Arts, Clubs & Robotics</div>
+              <div class="mini-card">Food, Health & Safety</div>
+              <div class="mini-card">IT & Technology Equipment</div>
+            </div>
+          </div>
+        </div> -->
+      </div>
+    </section>
+      <section id="about" class="about-section about-extended">
+      <div class="container">
+        <div class="section-title">
+          <h2>About MyBidhaa</h2>
+          <p>
+            A 2022 startup spin-off from Longhorn Publishers Digital Venture Studio,
+            built to eliminate procurement inefficiencies across Africa.
+          </p>
+        </div>
+
+        <div class="about-grid about-grid-extended">
+          <div class="about-card">
+            <div class="about-icon">🎯</div>
+            <h3>Mission & Vision</h3>
+            <p>
+              We solve market fragmentation, delivery friction, and school budget leakage with tech-driven solutions.
+            </p>
+          </div>
+          <div class="about-card">
+            <div class="about-icon">📊</div>
+            <h3>The Problem We Solve</h3>
+            <p>
+              Procurement inefficiencies, fragmented suppliers, and hidden delivery costs undermine learning outcomes and budgets.
+            </p>
+          </div>
+          <div class="about-card">
+            <div class="about-icon">⭐</div>
+            <h3>Core Values</h3>
+            <p>
+              Customer-Centricity, Innovation, Affordability, Integrity, and Impact-Driven metrics.
+            </p>
+          </div>
+        </div>
+
+        <div class="leaders-grid">
+          <div class="leader-card">
+            <h3>Leadership Team</h3>
+            <p>Muga Ang'ila, CEO & Founder</p>
+            <p>Maxwell Wahome, Group MD & CEO, Longhorn Publishers</p>
+            <p>Specialized dev, finance, and marketing executives.</p>
+          </div>
+          <div class="leader-card">
+            <h3>Board Advisory</h3>
+            <p>Dr. James Mworia, Group CEO, Centum Investment</p>
+            <p>James Ong'ang'a, CEO, LOHO Learning</p>
+          </div>
+        </div>
+
+        <div class="partners-wall">
+          <span>Safecom</span>
+          <span>Posta Kenya</span>
+          <span>Longhorn Publishers</span>
+          <span>Tierdata</span>
+          <span>Aspira</span>
+          <span>Sai Office</span>
+        </div>
+      </div>
+    </section>
+  <!-- Value Proposition -->
+    <section class="value-section">
+      <div class="container">
+        <div class="section-title">
+          <h2>Why Choose MyBidhaa?</h2>
+          <p>We remove friction from educational procurement and service delivery.</p>
+        </div>
+
+        <div class="value-grid">
+          <article class="value-card">
+            <h3>Shop Bila Stress</h3>
+            <p>Order online with nationwide doorstep or school delivery.</p>
+          </article>
+          <article class="value-card">
+            <h3>Pay on Delivery</h3>
+            <p>Available for selected school books and approved catalog items.</p>
+          </article>
+          <article class="value-card">
+            <h3>Flexible Payment Plans</h3>
+            <p>Spread purchase costs over time with partner credit options.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="tutors-marketplace" class="products-section ecosystem-section">
+      <div class="container">
+        <div class="section-title">
+          <h2>Core Services </h2>
+          <p>
+            The operational brands and services that power the MyBidhaa experience.
+          </p>
+        </div>
+
+        <div class="products-grid">
+          <div class="product-card">
+            <div class="product-card-inner">
+              <div class="product-bg bg-kuzza"></div>
+              <div class="product-overlay"></div>
+              <div class="product-content">
+                <span class="product-number">KUZZA</span>
+                <h3>Free School ERP & Revenue Platform</h3>
+                <p>
+                  100% free ERP for inclusive, smart, and profitable schools with
+                  digitized booklists, student and communication management,
+                  USSD/SMS offline ordering, and commission-backed school
+                  revenue tools.
+                </p>
+                <a href="#contact-us" class="btn btn-primary">Book a Free Demo / Onboard Your School</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-card-inner">
+              <div class="product-bg bg-edtours"></div>
+              <div class="product-overlay"></div>
+              <div class="product-content">
+                <span class="product-number">EDTOURS</span>
+                <h3>School-Aligned Educational Travel</h3>
+                <p>
+                  Safe, structured, curriculum-aligned travel experiences with
+                  one teacher traveling free for every 10 students.
+                </p>
+                <a href="#edtours" class="btn btn-primary">Download Tour Brochure</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-card-inner">
+              <div class="product-bg bg-edusystem"></div>
+              <div class="product-overlay"></div>
+              <div class="product-content">
+                <span class="product-number">EDSYSTEMS</span>
+                <h3>Smart Software & AI Efficiency</h3>
+                <p>
+                  Cloud-hosted school management systems, AI-integrated student
+                  analytics, performance forecasting, dropout alerts, and custom
+                  software engineering for Kenyan education needs.
+                </p>
+                <a href="#contact-us" class="btn btn-primary">Request a Free Demo</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-card-inner">
+              <div class="product-bg bg-edujenga"></div>
+              <div class="product-overlay"></div>
+              <div class="product-content">
+                <span class="product-number">TUTOR HUB</span>
+                <h3>Tutor & Learning Services Marketplace</h3>
+                <p>
+                  Book private tutors, access e-learning courses, and acquire
+                  revision guides or past papers through one interface.
+                </p>
+                <a href="#contact-us" class="btn btn-primary">Join as Tutor / Browse Learning</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Marketplace Categories -->
+    <section id="shop" class="marketplace-section">
+      <div class="container">
+        <div class="section-title">
+          <h2>Marketplace Categories</h2>
+          <p>
+            Direct entry points into the core marketplace catalogs schools and
+            families use every day.
+          </p>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card tall">
+            <span class="card-kicker">01</span>
+            <h3>Academic & Learning Resources</h3>
+            <p>Textbooks, stationery, STEM kits, revision materials, and class kits.</p>
+          </article>
+          <article class="bento-card">
+            <span class="card-kicker">02</span>
+            <h3>School Operations & Infrastructure</h3>
+            <p>Furniture, fixtures, maintenance, cleaning, and facility supplies.</p>
+          </article>
+          <article class="bento-card">
+            <span class="card-kicker">03</span>
+            <h3>Uniforms & Sports Accessories</h3>
+            <p>Tailored uniforms, PE kits, footwear, balls, and team gear.</p>
+          </article>
+          <article class="bento-card wide">
+            <span class="card-kicker">04</span>
+            <h3>Arts, Creativity & Clubs</h3>
+            <p>Music gear, drama props, robotics kits, and maker-space materials.</p>
+          </article>
+          <article class="bento-card">
+            <span class="card-kicker">05</span>
+            <h3>Food, Health, Safety & Security</h3>
+            <p>First aid, kitchen provisions, hygiene, and security essentials.</p>
+          </article>
+          <article class="bento-card tall">
+            <span class="card-kicker">06</span>
+            <h3>IT & Technology Equipment</h3>
+            <p>Laptops, projectors, printers, networking, accessories, and devices.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  
+    <!-- App Download -->
+    <section class="app-banner-section">
+      <div class="container">
+        <div class="app-banner">
+          <div>
+            <span class="banner-kicker">App Download</span>
+            <h2>Get the MyBidhaa app for faster ordering and account management.</h2>
+            <p>Available on Google Play and the Apple App Store.</p>
+          </div>
+          <div class="app-actions">
+            <a href="https://play.google.com/store" target="_blank" rel="noreferrer" class="btn btn-primary">Google Play</a>
+            <a href="https://www.apple.com/app-store/" target="_blank" rel="noreferrer" class="btn btn-outline">Apple App Store</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div id="edtech"></div>
+    <!-- Core Ecosystem -->
+
+
+    <!-- User Journeys -->
+    <section class="journey-section">
+      <div class="container">
+        <div class="section-title">
+          <h2>User Journeys & Checkout</h2>
+          <p>Role-based experiences and a checkout flow built for procurement at scale.</p>
+        </div>
+
+        <div class="journey-panels">
+          <div class="journey-card">
+            <h3>Parents</h3>
+            <p>Track deliveries, manage installments, and view student-specific booklists pushed by KUZZA.</p>
+          </div>
+          <div class="journey-card">
+            <h3>Schools / Institutions</h3>
+            <p>Bulk procurement portal, automated AI restocking tools, and ad placement managers.</p>
+          </div>
+          <div class="journey-card">
+            <h3>Vendors & Tutors</h3>
+            <p>Inventory uploads, order tracking, schedule management, and job bidding mechanics.</p>
+          </div>
+          <div class="journey-card journey-wide">
+            <h3>Seamless Checkout Funnel</h3>
+            <p>
+              Step-by-step order validation, county and town shipping details,
+              secure mobile money payment via Safaricom M-Pesa partnership, and partner credit options.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EdTours -->
+    <section id="edtours" class="edtours-section">
+      <div class="container">
+        <div class="section-title">
+          <h2>EdTours 2026 Destinations</h2>
+          <p>Curriculum-aligned travel with a clear incentive for group bookings.</p>
+        </div>
+        <div class="tour-banner">
+          <div class="tour-incentive">One teacher travels free for every 10 students.</div>
+          <div class="tour-grid">
+            <div class="tour-card">Paris & Brussels Tour <strong>£5,010 / $4,300</strong></div>
+            <div class="tour-card">UAE-Dubai Tour <strong>$1,400</strong></div>
+            <div class="tour-card">China Tour <strong>$2,200</strong></div>
+            <div class="tour-card">Singapore-Marina Tour <strong>$1,550</strong></div>
+            <div class="tour-card">Tanzania Mainland & Zanzibar Tour <strong>$950</strong></div>
+          </div>
+          <div class="hero-buttons">
+            <a href="#contact-us" class="btn btn-primary">Book a School Consultation</a>
+            <a href="#contact-us" class="btn btn-outline">Download Tour Brochure</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+  
+
+    <!-- Contact Section -->
+    <section id="contact-us" class="contact-section">
+      <div class="container">
+        <div class="contact-flex">
+          <div class="contact-info">
+            <div class="section-title">
+              <h2>Talk to MyBidhaa</h2>
+              <p>
+                Book a consultation, request a demo, or ask about procurement,
+                travel, tutoring, and software solutions.
+              </p>
+            </div>
+            <div class="info-list">
+              <div class="info-item">
+                <span class="icon">📍</span>
+                <div>
+                  <strong>Physical Address</strong>
+                  <p>Funzi Road, Industrial Area, Nairobi, Kenya</p>
+                </div>
+              </div>
+              <div class="info-item">
+                <span class="icon">📧</span>
+                <div>
+                  <strong>Inquiries</strong>
+                  <p>hello@mybidhaa.co.ke | +254 797 100 500</p>
+                </div>
+              </div>
+              <div class="info-item">
+                <span class="icon">⚡</span>
+                <div>
+                  <strong>Quick Access</strong>
+                  <p>Schools, Parents, Tutors, Vendors, and Institutions</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="contact-form-wrapper">
+            <form class="contact-form">
+              <div class="form-group">
+                <input type="text" placeholder="Full Name" required />
+              </div>
+              <div class="form-group">
+                <input type="email" placeholder="Business Email" required />
+              </div>
+              <div class="form-group">
+                <select required>
+                  <option value="" disabled selected>Select Service Type</option>
+                  <option value="marketplace">Marketplace Procurement</option>
+                  <option value="kuzza">KUZZA School ERP</option>
+                  <option value="tours">EdTours Consultation</option>
+                  <option value="systems">EdSystems Software</option>
+                  <option value="tutors">Tutor Marketplace</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <textarea
+                  placeholder="Tell us about your project requirements..."
+                  rows="4"
+                  required
+                ></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">
+                Request My Consultation
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="main-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <img src="img/rv.png" alt="MyBidhaa Logo" style="height: 56px; width: auto; object-fit: contain; margin-bottom: 1rem;">
+          <p>Simplifying Educational Procurement for schools, families, and partners.</p>
+          <div class="footer-contact-lines">
+            <span>Funzi Road, Industrial Area, Nairobi, Kenya</span>
+            <span>hello@mybidhaa.co.ke</span>
+            <span>+254 797 100 500</span>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <a href="#home">Sitemaps</a>
+          <a href="#contact-us">Merchant Terms</a>
+          <a href="#contact-us">Privacy Policy</a>
+          <a href="https://kuzza.mybidhaa.com/" target="_blank" rel="noreferrer">KUZZA Login</a>
+          <a href="https://edtours.mybidhaa.com/" target="_blank" rel="noreferrer">EdTours Booking</a>
+        </div>
+
+        <div class="footer-qr">
+          <div class="qr-box">
+            <span>Scan to Shop</span>
+          </div>
+          <p>Trusted checkout, delivery, and school procurement in one place.</p>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <p>&copy; 2026 MyBidhaa. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <script src="./js/main.js"></script>
+    <script>
+      const sidebarToggle = document.getElementById('sidebarToggle');
+      const sidebarClose = document.getElementById('sidebarClose');
+      const leftSidebar = document.getElementById('leftSidebar');
+      const sidebarBackdrop = document.getElementById('sidebarBackdrop');
+
+      function toggleSidebar() {
+        if(leftSidebar) {
+            leftSidebar.classList.toggle('active');
+            sidebarBackdrop.classList.toggle('active');
+            document.body.style.overflow = leftSidebar.classList.contains('active') ? 'hidden' : '';
+        }
+      }
+
+      if(sidebarToggle) sidebarToggle.addEventListener('click', toggleSidebar);
+      if(sidebarClose) sidebarClose.addEventListener('click', toggleSidebar);
+      if(sidebarBackdrop) sidebarBackdrop.addEventListener('click', toggleSidebar);
+    </script>
+  </body>
+</html>
